@@ -1,0 +1,82 @@
+<svg viewBox="0 0 640 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGlow" x1="0" y1="0" x2="640" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCEEEF"/>
+      <stop offset="0.55" stop-color="#F7E4E8"/>
+      <stop offset="1" stop-color="#E7F2F4"/>
+    </linearGradient>
+    <linearGradient id="bottleBody" x1="250" y1="150" x2="395" y2="455" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#FDF4F6"/>
+      <stop offset="1" stop-color="#F3DCE1"/>
+    </linearGradient>
+    <linearGradient id="calamineLiquid" x1="265" y1="220" x2="385" y2="445" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6B8C3"/>
+      <stop offset="1" stop-color="#DF7C8F"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="286" y1="88" x2="354" y2="146" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F4C5C"/>
+      <stop offset="1" stop-color="#196A7D"/>
+    </linearGradient>
+    <filter id="softShadow" x="190" y="70" width="270" height="430" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#0F4C5C" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="540" rx="32" fill="url(#bgGlow)"/>
+  <circle cx="515" cy="115" r="95" fill="#E89BA5" fill-opacity="0.18"/>
+  <circle cx="110" cy="430" r="110" fill="#0F4C5C" fill-opacity="0.08"/>
+  <circle cx="320" cy="280" r="175" stroke="#0F4C5C" stroke-opacity="0.08" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- Botanical soothing leaf arcs -->
+  <path d="M125 360C140 280 205 235 255 235C225 280 185 335 125 360Z" fill="#0F4C5C" fill-opacity="0.14"/>
+  <path d="M510 385C485 310 430 265 375 262C402 315 445 360 510 385Z" fill="#D86F82" fill-opacity="0.22"/>
+
+  <!-- Ground pedestal shadow -->
+  <ellipse cx="320" cy="462" rx="115" ry="18" fill="#0F4C5C" fill-opacity="0.14"/>
+
+  <!-- Bottle Group -->
+  <g filter="url(#softShadow)">
+    <!-- Cap -->
+    <rect x="288" y="88" width="64" height="46" rx="10" fill="url(#capGrad)"/>
+    <rect x="284" y="130" width="72" height="14" rx="5" fill="#09313C"/>
+    <!-- Neck -->
+    <rect x="298" y="144" width="44" height="18" fill="#F2E2E6"/>
+    <!-- Main Bottle -->
+    <path d="M262 198C262 174 282 158 302 158H338C358 158 378 174 378 198V424C378 441 364 455 347 455H293C276 455 262 441 262 424V198Z" fill="url(#bottleBody)" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Inner Calamine Pink Lotion Fill -->
+    <path d="M270 218C290 210 315 224 370 215V422C370 436 359 447 345 447H295C281 447 270 436 270 422V218Z" fill="url(#calamineLiquid)"/>
+    <!-- Label -->
+    <rect x="274" y="248" width="92" height="144" rx="10" fill="#FFFFFF" fill-opacity="0.96"/>
+    <rect x="274" y="248" width="92" height="24" rx="10" fill="#0F4C5C"/>
+    <rect x="274" y="262" width="92" height="10" fill="#0F4C5C"/>
+    <text x="320" y="264" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.2">JINKUSHAL</text>
+    <text x="320" y="297" text-anchor="middle" fill="#0F4C5C" font-family="Georgia, serif" font-size="14" font-weight="700">Calamine</text>
+    <text x="320" y="314" text-anchor="middle" fill="#D86F82" font-family="sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.5">LOTION</text>
+    <line x1="292" y1="326" x2="348" y2="326" stroke="#E8D2D7" stroke-width="1.2"/>
+    <text x="320" y="344" text-anchor="middle" fill="#536872" font-family="sans-serif" font-size="7.5" font-weight="600">SOOTHING SKIN CARE</text>
+    <text x="320" y="357" text-anchor="middle" fill="#536872" font-family="sans-serif" font-size="7">3RD-PARTY LAB TESTED</text>
+    <rect x="291" y="368" width="58" height="14" rx="7" fill="#FCEEEF"/>
+    <text x="320" y="378" text-anchor="middle" fill="#B84B60" font-family="sans-serif" font-size="6.8" font-weight="700">APPROVED GRADE</text>
+    <!-- Glass highlight -->
+    <rect x="274" y="182" width="8" height="245" rx="4" fill="#FFFFFF" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Floating Trust Pill 1 -->
+  <g transform="translate(56, 128)">
+    <rect width="174" height="62" rx="16" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="30" cy="31" r="16" fill="#FCEEEF"/>
+    <path d="M23 31L28 36L37 26" stroke="#D86F82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="27" fill="#0F4C5C" font-family="sans-serif" font-size="11.5" font-weight="700">Lab Tested Purity</text>
+    <text x="56" y="43" fill="#5E737D" font-family="sans-serif" font-size="9.5">3rd-Party Certified</text>
+  </g>
+
+  <!-- Floating Trust Pill 2 -->
+  <g transform="translate(414, 344)">
+    <rect width="176" height="62" rx="16" fill="#0F4C5C"/>
+    <circle cx="30" cy="31" r="16" fill="#1C687B"/>
+    <path d="M30 22L36 25V31C36 35 33 38.2 30 39.5C27 38.2 24 35 24 31V25L30 22Z" stroke="#FCEEEF" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="56" y="27" fill="#FFFFFF" font-family="sans-serif" font-size="11.5" font-weight="700">Authority Approved</text>
+    <text x="56" y="43" fill="#B9D9E0" font-family="sans-serif" font-size="9.5">Central &amp; State Standards</text>
+  </g>
+</svg>

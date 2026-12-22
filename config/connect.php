@@ -1,13 +1,12 @@
 <?php
 if (session_status() === PHP_SESSION_NONE) {
-    // session_start();
+    session_start();
 }
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
-
 // Database Configuration
-$local = true; 
+$local = true;
 
 if ($local) {
     $host = 'localhost';
@@ -34,7 +33,6 @@ if ($conn->connect_error) {
     die("Database Connection Failed: " . $conn->connect_error);
 }
 
-// Optional: Set Character Encoding to UTF-8
-$conn->set_charset("utf8");
-
+// Set Character Encoding to UTF-8MB4
+$conn->set_charset("utf8mb4");
 ?>

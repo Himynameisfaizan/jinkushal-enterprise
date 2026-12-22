@@ -1,0 +1,49 @@
+<svg viewBox="0 0 600 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="abBg" x1="0" y1="0" x2="600" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F4C5C"/>
+      <stop offset="1" stop-color="#196A7D"/>
+    </linearGradient>
+    <linearGradient id="pinkCard" x1="0" y1="0" x2="240" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCEEEF"/>
+      <stop offset="1" stop-color="#F6D7DD"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="480" rx="28" fill="url(#abBg)"/>
+  <circle cx="520" cy="80" r="110" fill="#FFFFFF" fill-opacity="0.06"/>
+  <circle cx="70" cy="420" r="120" fill="#E27A8D" fill-opacity="0.16"/>
+
+  <!-- Lab Card -->
+  <rect x="44" y="48" width="250" height="384" rx="22" fill="url(#pinkCard)"/>
+  <text x="72" y="96" fill="#0F4C5C" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">QUALITY ASSURANCE</text>
+  <text x="72" y="132" fill="#0F4C5C" font-family="Georgia, serif" font-size="25" font-weight="700">Dermatology</text>
+  <text x="72" y="162" fill="#0F4C5C" font-family="Georgia, serif" font-size="25" font-weight="700">Grade Purity</text>
+  <rect x="72" y="186" width="52" height="4" rx="2" fill="#D86F82"/>
+  <text x="72" y="220" fill="#415B66" font-family="sans-serif" font-size="12.5">Batch-verified formulation</text>
+  <text x="72" y="240" fill="#415B66" font-family="sans-serif" font-size="12.5">for soothing skin relief.</text>
+
+  <!-- Stylized dropper / flask icon -->
+  <g transform="translate(88, 276)">
+    <rect width="160" height="122" rx="18" fill="#FFFFFF"/>
+    <path d="M68 26H92M74 26V48L54 84C51 90 55 98 62 98H98C105 98 109 90 106 84L86 48V26" stroke="#0F4C5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M62 76H98L103 86C105 90 102 94 98 94H62C58 94 55 90 57 86L62 76Z" fill="#E68A9B"/>
+    <circle cx="76" cy="84" r="3" fill="#FFFFFF"/>
+    <circle cx="88" cy="88" r="2.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Right Column Info Cards -->
+  <rect x="320" y="48" width="236" height="178" rx="22" fill="#FFFFFF" fill-opacity="0.11" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="346" y="92" fill="#FCEEEF" font-family="sans-serif" font-size="36" font-weight="800">20+</text>
+  <text x="346" y="122" fill="#FFFFFF" font-family="sans-serif" font-size="15" font-weight="700">Years Experience</text>
+  <text x="346" y="148" fill="#C4DFE5" font-family="sans-serif" font-size="12">Established in 2010 in</text>
+  <text x="346" y="166" fill="#C4DFE5" font-family="sans-serif" font-size="12">Pali Marwar, Rajasthan</text>
+  <rect x="346" y="186" width="118" height="22" rx="11" fill="#D86F82"/>
+  <text x="405" y="201" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="10" font-weight="700">MAKE IN INDIA</text>
+
+  <rect x="320" y="250" width="236" height="182" rx="22" fill="#FFFFFF"/>
+  <text x="346" y="290" fill="#D86F82" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">EXPORT READY</text>
+  <text x="346" y="320" fill="#0F4C5C" font-family="Georgia, serif" font-size="21" font-weight="700">Central &amp; State</text>
+  <text x="346" y="346" fill="#0F4C5C" font-family="Georgia, serif" font-size="21" font-weight="700">Approved Unit</text>
+  <text x="346" y="376" fill="#536872" font-family="sans-serif" font-size="12">Third-party lab tested lots</text>
+  <text x="346" y="395" fill="#536872" font-family="sans-serif" font-size="12">for Pan-India &amp; global buyers.</text>
+</svg>
