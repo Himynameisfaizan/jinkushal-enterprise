@@ -16,9 +16,9 @@ if ($local) {
     $site = "http://localhost/office_php_project/jinkushal/";
 } else {
     $host = 'localhost';
-    $username = 'u799879276_shreeji';
-    $password = 'Shree@ji1';
-    $dbName = 'u799879276_shreeji';
+    $username = 'u427250797_jinkushal';
+    $password = 'Jinkushal@shri1';
+    $dbName = 'u427250797_jinkushal';
     $site = 'https://constant-mediumpurple-falcon-14.hostingersite.com/';
 }
 
