@@ -12,7 +12,7 @@ if ($local) {
     $host = 'localhost';
     $username = 'root';
     $password = '';
-    $dbName = 'jinkushal';
+    $dbName = 'vinkushal';
     $site = "http://localhost/office_php_project/jinkushal/";
 } else {
     $host = 'localhost';
