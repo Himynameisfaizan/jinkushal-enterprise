@@ -1,0 +1,15 @@
+# robots.txt for Shreeji Pet & Polymers (ShreejiPET®) - MIDC Amravati, Maharashtra
+
+User-agent: *
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /404.php
+Disallow: /submit-enquiry.php
+
+Allow: /
+Allow: /assets/
+Allow: /uploads/
+
+# Official XML Sitemap (Live www domain)
+Sitemap: https://www.shreejipet.com/sitemap.xml
