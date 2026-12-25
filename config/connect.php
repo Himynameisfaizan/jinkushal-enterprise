@@ -19,7 +19,7 @@ if ($local) {
     $username = 'u427250797_jinkushal';
     $password = 'Jinkushal@shri1';
     $dbName = 'u427250797_jinkushal';
-    $site = 'https://constant-mediumpurple-falcon-14.hostingersite.com/';
+    $site = 'https://grand-seashell-emu-71.hostingersite.com/';
 }
 
 // Make `$site` global
